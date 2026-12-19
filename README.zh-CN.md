@@ -12,6 +12,8 @@
 
 </div>
 
+[桌宠案例实操说明](COURSE_OPERATION_GUIDE.md) · 从空文件夹开始，用 Electron 做出能移动、能拖拽、能聊天的桌宠。
+
 ## 目录
 
 - [特性](#特性)

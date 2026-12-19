@@ -8,6 +8,8 @@ It breathes, wanders near its home position, reacts when clicked, and can be dra
 
 Eight characters are included: Hippo, Pikachu, Gardevoir, Giratina, Gundam, Little Mao, Luffy, and Zoro.
 
+[Classroom guide in Chinese](COURSE_OPERATION_GUIDE.md) · Build a small Electron pet from scratch, then add animation, drag controls and chat.
+
 ## Features
 
 - **Swappable characters** — each skin shares the same movement, expressions, affection, and interaction systems.
